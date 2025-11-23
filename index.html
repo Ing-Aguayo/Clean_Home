@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CleanHome - Artículos de Limpieza</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background: #f5f6fa;
+            color: #333;
+        }
+        header {
+            background: #4CAF50;
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.3rem;
+            font-weight: 600;
+        }
+        .hero {
+            background: url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=60') center/cover;
+            height: 320px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
+        }
+        .hero h2 {
+            font-size: 2.5rem;
+            background: rgba(0,0,0,0.4);
+            padding: 10px 20px;
+            border-radius: 10px;
+        }
+        .productos {
+            max-width: 1100px;
+            margin: 40px auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            padding: 0 20px;
+        }
+        .card {
+            background: #fff;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            padding: 20px;
+            text-align: center;
+            transition: 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+        }
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .card h3 {
+            margin: 15px 0 5px;
+            font-size: 1.3rem;
+        }
+        .card p {
+            font-size: 0.95rem;
+            color: #555;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 10px 15px;
+            background: #4CAF50;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: 0.2s;
+        }
+        .btn:hover {
+            background: #3a9c41;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #4CAF50;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>CleanHome</h1>
+        <p>Los mejores artículos de limpieza a tu alcance</p>
+    </header>
+
+    <section class="hero">
+        <h2>Haz que tu hogar brille ✨</h2>
+    </section>
+
+    <section class="productos">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1581579188871-45ea61f2a0c8?auto=format&fit=crop&w=800&q=60" alt="Detergente">
+            <h3>Detergente Líquido</h3>
+            <p>Fórmula poderosa para limpieza profunda.</p>
+            <a href="#" class="btn">Comprar</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1583947581924-860b9c89ac34?auto=format&fit=crop&w=800&q=60" alt="Escoba premium">
+            <h3>Escoba Premium</h3>
+            <p>Ideal para interiores y exteriores.</p>
+            <a href="#" class="btn">Comprar</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1603712725038-7cc27b1b6f53?auto=format&fit=crop&w=800&q=60" alt="Guantes de limpieza">
+            <h3>Guantes de Latex</h3>
+            <p>Protección y comodidad para cualquier tarea.</p>
+            <a href="#" class="btn">Comprar</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1581578010700-4c9b60acca9b?auto=format&fit=crop&w=800&q=60" alt="Trapeador">
+            <h3>Trapeador Ultra</h3>
+            <p>Absorción máxima y limpieza eficiente.</p>
+            <a href="#" class="btn">Comprar</a>
+        </div>
+    </section>
+
+    <footer>
+        © 2025 CleanHome - Todos los derechos reservados
+    </footer>
+</body>
+</html>
